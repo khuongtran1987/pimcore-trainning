@@ -25,3 +25,9 @@ Thumbs.db
 # Pimcore
 /public/var/
 /web/var/
+
+# Sensitive files
+config/pimcore/google-api-private-key.json
+
+# Database Dump
+/dump/
